@@ -84,3 +84,33 @@ Options:
 - `cf dns get example.com sub1.example.com`
 - `cf dns get example.com b9be87b67698e5d3c5efe837529d82d0`
 - `cf dns get example.com default._domainkey --field=content`
+
+---
+
+## Update DNS Record
+
+Update information for a specific DNS record. See api doc here: https://api.cloudflare.com/#dns-records-for-a-zone-update-dns-record
+
+**Command**: `cf dns update <zone> <record>`
+
+**Options**:
+```
+Options:
+  --version    Show version number                                                                             [boolean]
+  --help       Show help                                                                                       [boolean]
+  --format     Format the output, value: table, string, json, list                                              [string]
+  --separator  Separator value when the output format is string                                  [string] [default: " "]
+  --fields     Fields to return                                   [string] [default: "id,type,name,content,proxied,ttl"]
+  --type       DNS record type, default A                                             [string] [required] [default: "A"]
+  --name       DNS record name                                                                       [string] [required]
+  --content    DNS record content                                                                    [string] [required]
+  --ttl        Time to live for DNS record. Value of 1 is 'automatic'                            [string] [default: "1"]
+  --proxied    Whether the record is receiving the performance and security benefits of Cloudflare, default: true
+                                                                                                [string] [default: true]
+  --priority   Used with some records like MX and SRV to determine priority. If you do not supply a priority for an MX
+               record, a default value of 0 will be set                                            [string] [default: 0]
+```
+
+**Samples**:
+- `cf dns update example.com b9be87b67698e5d3c5efe837529d82d0 --type="TXT" --content="222"`
+- `cf dns update example.com sub1.example.com --content="1.2.3.4"`
