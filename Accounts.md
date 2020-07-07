@@ -1,6 +1,6 @@
 ## Commands
 
-## List
+## List Accounts
 
 List all accounts you have ownership or verified access to.
 
@@ -31,7 +31,7 @@ List all accounts you have ownership or verified access to.
 - `fields`: Choose what fields you want to show. Available: id, name, settings. enforce_twofactor, created_on
 - `format`: Format the output, value: table, string, json, list
 
-## Get
+## Account Details
 
 Get information about a specific account that you are a member of.
 
