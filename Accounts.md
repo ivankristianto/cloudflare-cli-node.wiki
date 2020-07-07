@@ -4,58 +4,46 @@
 
 List all accounts you have ownership or verified access to.
 
-**Command**: `cf account list [--fields] [--format] [--perPage] [--page] [--order] [--direction]`
+**Command**: `cf account list`
 
 **Api Doc**: https://api.cloudflare.com/#accounts-list-accounts
 
-**API Response object from Cloudflare API:**
+**Options**:
 ```
-{
-  "success": true,
-  "errors": [],
-  "messages": [],
-  "result": [
-    {
-      "id": "01a7362d577a6c3019a474fd6f485823",
-      "name": "Demo Account",
-      "settings": {
-        "enforce_twofactor": false
-      },
-      "created_on": "2014-03-01T12:21:02.0000Z"
-    }
-  ]
-}
+Options:
+  --version    Show version number                                                                             [boolean]
+  --help       Show help                                                                                       [boolean]
+  --format     Format the output, value: table, string, json, list                                              [string]
+  --separator  Separator value when the output format is string                                  [string] [default: " "]
+  --fields     Fields to return                                                       [string] [default: "id,name,type"]
+  --perPage    Number of zones per page                                                                    [default: 20]
+  --page       Page number of paginated results                                                             [default: 1]
+  --order      Field to order zones by                                                        [string] [default: "name"]
+  --direction  Direction to order zones                                                        [string] [default: "asc"]
 ```
 
-**Optional Args:**
-- `fields`: Choose what fields you want to show. Available: id, name, settings. enforce_twofactor, created_on
-- `format`: Format the output, value: table, string, json, list
+**Samples**:
+- `cf accounts list`
+- `cf accounts list --fields=id --perPage=100`
 
 ## Account Details
 
 Get information about a specific account that you are a member of.
 
-**Command**: `cf accounts get <accountId> [--fields] [--format]`
+**Command**: `cf accounts get <accountId>`
 
 **Api Doc**: https://api.cloudflare.com/#accounts-account-details
 
-**API Response object from Cloudflare API:**
+**Options**:
 ```
-{
-  "success": true,
-  "errors": [],
-  "messages": [],
-  "result": {
-    "id": "01a7362d577a6c3019a474fd6f485823",
-    "name": "Demo Account",
-    "settings": {
-      "enforce_twofactor": false
-    },
-    "created_on": "2014-03-01T12:21:02.0000Z"
-  }
-}
+Options:
+  --version    Show version number                                                                             [boolean]
+  --help       Show help                                                                                       [boolean]
+  --format     Format the output, value: table, string, json, list                                              [string]
+  --separator  Separator value when the output format is string                                  [string] [default: " "]
+  --fields     Fields to return                                                       [string] [default: "id,name,type"]
 ```
 
-**Optional Args:**
-- `fields`: Choose what fields you want to show. Available: id, name, settings. enforce_twofactor, created_on
-- `format`: Format the output, value: table, string, json, list
+**Samples**:
+- `cf accounts get 4e7484688d19b7abda970c97d12345d5`
+- `cf accounts get 4e7484688d19b7abda970c97d12345d5 --fields=created_on`
