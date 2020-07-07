@@ -91,6 +91,6 @@ Options:
 ```
 
 **Samples**:
-- `cf firewall delete example.com 75aa6e3c9925412bb1f4363429192c82
+- `cf firewall delete example.com 75aa6e3c9925412bb1f4363429192c82`
 
 **Note**: Delete firewall rule will not delete the filter. You need to delete the filter separately.
