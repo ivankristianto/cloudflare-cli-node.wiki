@@ -1,6 +1,6 @@
 ## List DNS Records
 
-List, search, sort, and filter a zones' DNS records.
+List, search, sort, and filter a zones' DNS records. See api doc here: https://api.cloudflare.com/#dns-records-for-a-zone-list-dns-records
 
 **Command**: `cf dns list <zone>`
 
@@ -23,8 +23,6 @@ Options:
                SMIMEA, SSHFP, TLSA, URI                                                                     [string]
 ```
 
-**Api Doc**: https://api.cloudflare.com/#dns-records-for-a-zone-list-dns-records
-
 **Samples**:
 - `cf dns list example.com`
 - `cf dns list example.com --perPage=2 --page=3`
@@ -37,11 +35,27 @@ Options:
 
 ## Create DNS Record
 
-Create a new DNS record for a zone. See the record object definitions for required attributes for each record type.
+Create a new DNS record for a zone. See the record object definitions for required attributes for each record type. See api doc here: https://api.cloudflare.com/#dns-records-for-a-zone-create-dns-record
 
 **Command**: `cf dns create <zone>`
 
-**Api Doc**: https://api.cloudflare.com/#dns-records-for-a-zone-create-dns-record
+**Options**:
+```
+Options:
+  --version    Show version number                                                                             [boolean]
+  --help       Show help                                                                                       [boolean]
+  --format     Format the output, value: table, string, json, list                                              [string]
+  --separator  Separator value when the output format is string                                  [string] [default: " "]
+  --fields     Fields to return                                   [string] [default: "id,type,name,content,proxied,ttl"]
+  --type       DNS record type, default A                                             [string] [required] [default: "A"]
+  --name       DNS record name                                                                       [string] [required]
+  --content    DNS record content                                                                    [string] [required]
+  --ttl        Time to live for DNS record. Value of 1 is 'automatic'                            [string] [default: "1"]
+  --proxied    Whether the record is receiving the performance and security benefits of Cloudflare, default: true
+                                                                                                [string] [default: true]
+  --priority   Used with some records like MX and SRV to determine priority. If you do not supply a priority for an MX
+               record, a default value of 0 will be set                                            [string] [default: 0]
+```
 
 **Samples**:
 - `cf dns create example.com --type=A --name=sub1 --content=1.2.3.4`
@@ -52,11 +66,19 @@ Create a new DNS record for a zone. See the record object definitions for requir
 
 ## DNS Record Details
 
-Get information about a specific DNS record.
+Get information about a specific DNS record. See api doc here: https://api.cloudflare.com/#dns-records-for-a-zone-dns-record-details
 
 **Command**: `cf dns get <zone> <record>`
 
-**Api Doc**: https://api.cloudflare.com/#dns-records-for-a-zone-dns-record-details
+**Options**:
+```
+Options:
+  --version    Show version number                                                                             [boolean]
+  --help       Show help                                                                                       [boolean]
+  --fields     Fields to return                                   [string] [default: "id,type,name,content,proxied,ttl"]
+  --format     Format the output, value: table, string, json, list                            [string] [default: "list"]
+  --separator  Separator value when the output format is string                                  [string] [default: " "]
+```
 
 **Samples**:
 - `cf dns get example.com sub1.example.com`
