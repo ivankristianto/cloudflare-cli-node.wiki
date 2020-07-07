@@ -1,5 +1,3 @@
-## Commands
-
 ## List DNS Records
 
 List, search, sort, and filter a zones' DNS records.
@@ -27,36 +25,6 @@ Options:
 
 **Api Doc**: https://api.cloudflare.com/#dns-records-for-a-zone-list-dns-records
 
-**API Response object from Cloudflare API:**
-```
-{
-  "success": true,
-  "errors": [],
-  "messages": [],
-  "result": [
-    {
-      "id": "372e67954025e0ba6aaa6d586b9e0b59",
-      "type": "A",
-      "name": "example.com",
-      "content": "198.51.100.4",
-      "proxiable": true,
-      "proxied": false,
-      "ttl": 120,
-      "locked": false,
-      "zone_id": "023e105f4ecef8ad9ca31a8372d0c353",
-      "zone_name": "example.com",
-      "created_on": "2014-01-01T05:20:00.12345Z",
-      "modified_on": "2014-01-01T05:20:00.12345Z",
-      "data": {},
-      "meta": {
-        "auto_added": true,
-        "source": "primary"
-      }
-    }
-  ]
-}
-```
-
 **Samples**:
 - `cf dns list example.com`
 - `cf dns list example.com --perPage=2 --page=3`
@@ -65,45 +33,32 @@ Options:
 - `cf dns list example.com --type=A`
 - `cf dns list example.com --type=CNAME`
 
-
+---
 
 ## Create DNS Record
 
 Create a new DNS record for a zone. See the record object definitions for required attributes for each record type.
 
-**Command**: `cf zones create <zone>`
+**Command**: `cf dns create <zone>`
 
 **Api Doc**: https://api.cloudflare.com/#dns-records-for-a-zone-create-dns-record
-
-**API Response object from Cloudflare API:**
-```
-{
-  "success": true,
-  "errors": [],
-  "messages": [],
-  "result": {
-    "id": "372e67954025e0ba6aaa6d586b9e0b59",
-    "type": "A",
-    "name": "example.com",
-    "content": "198.51.100.4",
-    "proxiable": true,
-    "proxied": false,
-    "ttl": 120,
-    "locked": false,
-    "zone_id": "023e105f4ecef8ad9ca31a8372d0c353",
-    "zone_name": "example.com",
-    "created_on": "2014-01-01T05:20:00.12345Z",
-    "modified_on": "2014-01-01T05:20:00.12345Z",
-    "data": {},
-    "meta": {
-      "auto_added": true,
-      "source": "primary"
-    }
-  }
-}
-```
 
 **Samples**:
 - `cf dns create example.com --type=A --name=sub1 --content=1.2.3.4`
 - `cf dns create example.com --type=MX --name="example.com" --content=example.com`
 - `cf dns create example.com --type=TXT --name="example.com" --content="v=spf1 +a +mx +ip4:1.2.3.4 ~all"`
+
+---
+
+## DNS Record Details
+
+Get information about a specific DNS record.
+
+**Command**: `cf dns get <zone> <record>`
+
+**Api Doc**: https://api.cloudflare.com/#dns-records-for-a-zone-dns-record-details
+
+**Samples**:
+- `cf dns get example.com sub1.example.com`
+- `cf dns get example.com b9be87b67698e5d3c5efe837529d82d0`
+- `cf dns get example.com default._domainkey --field=content`
