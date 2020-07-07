@@ -2,10 +2,7 @@
 
 > This package allows you to manage your Cloudflare Accounts through cli interface.
 
-## Cloudflare API Official Documentation
-
-1. [General API](https://api.cloudflare.com)
-1. [Firewalls & Filters API](https://developers.cloudflare.com/firewall/api/cf-firewall-rules)
+![Build and Test](https://github.com/ivankristianto/cloudflare-cli-node/workflows/Build%20and%20Test/badge.svg) [![Release Version](https://img.shields.io/github/release/ivankristianto/cloudflare-cli-node.svg)](https://github.com/ivankristianto/cloudflare-cli-node/releases/latest) [![MIT License](https://img.shields.io/github/license/ivankristianto/cloudflare-cli-node.svg)](https://github.com/ivankristianto/cloudflare-cli-node/blob/master/LICENSE)
 
 ## Requirements
 
@@ -17,6 +14,14 @@
 1. Generate your Cloudflare API Token, [see this doc](https://support.cloudflare.com/hc/en-us/articles/200167836-Managing-API-Tokens-and-Keys)
 1. Run `cf config setup`, and use your api token.
 1. Run `cf --help` for all available commands.
+
+## Documentation
+
+Documentation is available at [the wiki page](https://github.com/ivankristianto/cloudflare-cli-node/wiki) for all the available commands and the optional arguments.
+
+## Contributing
+
+Pull requests and feedback are welcome. _Contributing guideline will be added later._
 
 ## Changelog
 
