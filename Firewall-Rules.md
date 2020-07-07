@@ -72,8 +72,8 @@ Options:
 **Samples**:
 - `cf firewall create example.com --action=allow --expression="ip.src eq 1.2.3.4"`
 - `cf firewall create example.com --action=block --expression="ip.src eq 4.5.6.7"`
-- `cf firewall create example.com --action=block --expression="$(cat ~/Downloads/filter.txt)" --description='Block Spammer'
-- `cf firewall create example.com --action=block --filterId="75aa6e3c9925412bb1f4363429192c82" --description='Block Spammer'
+- `cf firewall create example.com --action=block --expression="$(cat ~/Downloads/filter.txt)" --description='Block Spammer'`
+- `cf firewall create example.com --action=block --filterId="75aa6e3c9925412bb1f4363429192c82" --description='Block Spammer'`
 
 ---
 
