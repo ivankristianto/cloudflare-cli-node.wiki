@@ -1,12 +1,8 @@
-## Commands
-
 ## List Accounts
 
-List all accounts you have ownership or verified access to.
+List all accounts you have ownership or verified access to. See the api doc here: https://api.cloudflare.com/#accounts-list-accounts
 
 **Command**: `cf account list`
-
-**Api Doc**: https://api.cloudflare.com/#accounts-list-accounts
 
 **Options**:
 ```
@@ -28,11 +24,9 @@ Options:
 
 ## Account Details
 
-Get information about a specific account that you are a member of.
+Get information about a specific account that you are a member of. See the api doc here: https://api.cloudflare.com/#accounts-account-details
 
 **Command**: `cf accounts get <accountId>`
-
-**Api Doc**: https://api.cloudflare.com/#accounts-account-details
 
 **Options**:
 ```
