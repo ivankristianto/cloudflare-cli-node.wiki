@@ -45,8 +45,8 @@ Options:
   --order      Field to order zones by                                                    [string] [default: "name"]
   --direction  Direction to order zones                                                    [string] [default: "asc"]
   --status     Status of the zone                                                       [string] [default: "active"]
-  --type       DNS record type, valid values: A, AAAA, CNAME, TXT, SRV, LOC, MX, NS, SPF, CERT, DNSKEY, DS, NAPTR,
-               SMIMEA, SSHFP, TLSA, URI                                                                     [string]
+  --type       DNS record type, valid values: A, AAAA, CNAME, TXT, SRV, 
+               LOC, MX, NS, SPF, CERT, DNSKEY, DS, NAPTR,SMIMEA, SSHFP, TLSA, URI.                          [string]
 ```
 
 **Samples**:
@@ -77,10 +77,10 @@ Options:
   --name       DNS record name                                                                       [string] [required]
   --content    DNS record content                                                                    [string] [required]
   --ttl        Time to live for DNS record. Value of 1 is 'automatic'                            [string] [default: "1"]
-  --proxied    Whether the record is receiving the performance and security benefits of Cloudflare, default: true
-                                                                                                [string] [default: true]
-  --priority   Used with some records like MX and SRV to determine priority. If you do not supply a priority for an MX
-               record, a default value of 0 will be set                                            [string] [default: 0]
+  --proxied    Whether the record is receiving the performance and security 
+               benefits of Cloudflare                                                           [string] [default: true]
+  --priority   Used with some records like MX and SRV to determine priority. 
+               If you do not supply a priority for an MX record, a default value of 0 will be set  [string] [default: 0]
 ```
 
 **Samples**:
@@ -148,13 +148,6 @@ Delete a specific DNS record. See api doc here: https://api.cloudflare.com/#dns-
 
 **Command**: `cf dns delete <zone> <record>`
 
-**Options**:
-```
-Options:
-  --version  Show version number                                                                               [boolean]
-  --help     Show help                                                                                         [boolean]
-```
-
 **Samples**:
 - `cf dns delete example.com b9be87b67698e5d3c5efe837529d82d0`
 - `cf dns delete example.com sub1.example.com`
@@ -170,9 +163,7 @@ You can upload your [BIND config](https://en.wikipedia.org/wiki/Zone_file) throu
 **Options**:
 ```
 Options:
-  --version    Show version number                                                                             [boolean]
-  --help       Show help                                                                                       [boolean]
-  --inputFile  Input file path                                                                       [string] [required]
+  --inputFile  Input file path                                    [string] [required]
 ```
 
 **Samples**:
@@ -189,9 +180,7 @@ You can export your [BIND config](https://en.wikipedia.org/wiki/Zone_file) throu
 **Options**:
 ```
 Options:
-  --version  Show version number                                                                               [boolean]
-  --help     Show help                                                                                         [boolean]
-  --output   Output file path                                                                        [string] [required]
+  --output   Output file path                                      [string] [required]
 ```
 
 **Samples**:
