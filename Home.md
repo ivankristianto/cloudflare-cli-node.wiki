@@ -2,6 +2,11 @@
 
 > This package allows you to manage your Cloudflare Accounts through cli interface.
 
+## Cloudflare API Official Documentation
+
+1. [General API](https://api.cloudflare.com)
+1. [Firewalls & Filters API](https://developers.cloudflare.com/firewall/api/cf-firewall-rules)
+
 ## Requirements
 
 * Node.js 10 or above
