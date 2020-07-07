@@ -23,8 +23,6 @@ Options:
 
 ## Update Minify Settings
 
-Update zone minify settings. See api doc here: https://api.cloudflare.com/#zone-settings-get-minify-setting
-
 **Command**: `cf zones settings minify <zone> --value=<value>`
 
 **Samples**:
