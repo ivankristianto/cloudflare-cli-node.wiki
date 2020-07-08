@@ -31,11 +31,11 @@ Get information about a specific account that you are a member of. See the api d
 **Options**:
 ```
 Options:
-  --version    Show version number                                                                [boolean]
-  --help       Show help                                                                          [boolean]
-  --format     Format the output, value: table, string, json, list                                 [string]
-  --separator  Separator value when the output format is string                     [string] [default: " "]
-  --fields     Fields to return                                          [string] [default: "id,name,type"]
+  --version    Show version number                                                              [boolean]
+  --help       Show help                                                                        [boolean]
+  --format     Format the output, value: table, string, json, list                               [string]
+  --separator  Separator value when the output format is string                   [string] [default: " "]
+  --fields     Fields to return                                        [string] [default: "id,name,type"]
 ```
 
 **Samples**:
