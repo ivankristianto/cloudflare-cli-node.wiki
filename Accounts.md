@@ -7,15 +7,15 @@ List all accounts you have ownership or verified access to. See the api doc here
 **Options**:
 ```
 Options:
-  --version    Show version number                                                                             [boolean]
-  --help       Show help                                                                                       [boolean]
-  --format     Format the output, value: table, string, json, list                                              [string]
-  --separator  Separator value when the output format is string                                  [string] [default: " "]
-  --fields     Fields to return                                                       [string] [default: "id,name,type"]
-  --perPage    Number of zones per page                                                                    [default: 20]
-  --page       Page number of paginated results                                                             [default: 1]
-  --order      Field to order zones by                                                        [string] [default: "name"]
-  --direction  Direction to order zones                                                        [string] [default: "asc"]
+  --version    Show version number                                                                 [boolean]
+  --help       Show help                                                                           [boolean]
+  --format     Format the output, value: table, string, json, list                                  [string]
+  --separator  Separator value when the output format is string                      [string] [default: " "]
+  --fields     Fields to return                                           [string] [default: "id,name,type"]
+  --perPage    Number of zones per page                                                        [default: 20]
+  --page       Page number of paginated results                                                 [default: 1]
+  --order      Field to order zones by                                            [string] [default: "name"]
+  --direction  Direction to order zones                                            [string] [default: "asc"]
 ```
 
 **Samples**:
@@ -31,11 +31,11 @@ Get information about a specific account that you are a member of. See the api d
 **Options**:
 ```
 Options:
-  --version    Show version number                                                                             [boolean]
-  --help       Show help                                                                                       [boolean]
-  --format     Format the output, value: table, string, json, list                                              [string]
-  --separator  Separator value when the output format is string                                  [string] [default: " "]
-  --fields     Fields to return                                                       [string] [default: "id,name,type"]
+  --version    Show version number                                                                  [boolean]
+  --help       Show help                                                                            [boolean]
+  --format     Format the output, value: table, string, json, list                                   [string]
+  --separator  Separator value when the output format is string                       [string] [default: " "]
+  --fields     Fields to return                                            [string] [default: "id,name,type"]
 ```
 
 **Samples**:
