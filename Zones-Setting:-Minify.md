@@ -26,4 +26,4 @@ Options:
 **Command**: `cf zones settings minify <zone> --value=<value>`
 
 **Samples**:
-- `cf zones settings minify example.com --value {\"css\":\"on\", \"html\":\"on\", \"js\":\"on\"}`
+- `cf zones settings minify example.com --value "{\"css\":\"on\",\"html\":\"on\",\"js\":\"on\"}"`
