@@ -174,3 +174,27 @@ Delete an existing zone. **Warning:** This command will delete a zone and irreve
 **Samples**:
 - `cf zones delete b9be87b67698e5d3c5efe837529d82d0`
 - `cf zones delete example.com`
+
+---
+
+## Activation Check (since 0.3.0)
+
+Initiate another zone activation check
+
+**Command**: `cf zones activation_check [zones...]`
+
+**Options**:
+```
+Options:
+  --version         Show version number                                                                        [boolean]
+  --disableSpinner  Disable spinner                                                           [boolean] [default: false]
+  --verbose         Enable verbose messages                                                   [boolean] [default: false]
+  --help            Show help                                                                                  [boolean]
+  --format          Format the output, value: table, string, json, list                                         [string]
+  --separator       Separator value when the output format is string                             [string] [default: " "]
+  --fields          Fields to return                                           [string] [default: "name,status,message"]
+```
+
+**Samples**:
+- `cf zones activation_check b9be87b67698e5d3c5efe837529d82d0`
+- `cf zones activation_check example.com example2.com example3.com`
