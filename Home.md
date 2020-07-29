@@ -19,7 +19,7 @@
 
 Documentation is available at [the wiki page](https://github.com/ivankristianto/cloudflare-cli-node/wiki) for all the available commands and the optional arguments.
 
-**Notes** Since version 0.4.0, it allows to store multiple tokens. And to use specific token pass `--useToken=<tokenName>`.
+**Note, since version 0.4.0, it allows to store multiple tokens. And to use specific token pass `--useToken=<tokenName>`.**
 
 ## Contributing
 
