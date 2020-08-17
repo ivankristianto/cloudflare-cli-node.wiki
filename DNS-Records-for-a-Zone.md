@@ -151,6 +151,7 @@ Delete a specific DNS record. See api doc here: https://api.cloudflare.com/#dns-
 **Samples**:
 - `cf dns delete example.com b9be87b67698e5d3c5efe837529d82d0`
 - `cf dns delete example.com sub1.example.com`
+- `cf dns delete example.com sub1.example.com sub2.example.com sub3.example.com`
 
 ---
 
