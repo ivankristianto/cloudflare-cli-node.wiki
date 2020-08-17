@@ -68,21 +68,27 @@ List, search, sort, and filter your zones. See api doc here: https://api.cloudfl
 **Options**:
 ```
 Options:
-  --version    Show version number                                                                             [boolean]
-  --help       Show help                                                                                       [boolean]
-  --format     Format the output, value: table, string, json, list                                              [string]
-  --separator  Separator value when the output format is string                                  [string] [default: " "]
-  --fields     Fields to return                                        [string] [default: "id,name,status,name_servers"]
-  --perPage    Number of zones per page                                                                    [default: 20]
-  --page       Page number of paginated results                                                             [default: 1]
-  --order      Field to order zones by                                                        [string] [default: "name"]
-  --direction  Direction to order zones                                                        [string] [default: "asc"]
-  --status     Status of the zone                                                                               [string]
-  --zoneName   Array of domain names                                                                             [array]
+  --version         Show version number                                                                    [boolean]
+  --disableSpinner  Disable spinner                                                       [boolean] [default: false]
+  --verbose         Enable verbose messages                                               [boolean] [default: false]
+  --useToken        Use specific token                                                        [string] [default: ""]
+  --help            Show help                                                                              [boolean]
+  --format          Format the output, value: table, string, json, list                                     [string]
+  --separator       Separator value when the output format is string                         [string] [default: " "]
+  --account         Filter by account id                                                                    [string]
+  --direction       Direction to order zones                                               [string] [default: "asc"]
+  --exportCsv       File path tp export as CSV File                                                         [string]
+  --fields          Fields to return                               [string] [default: "id,name,status,name_servers"]
+  --order           Field to order zones by                                               [string] [default: "name"]
+  --perPage         Number of zones per page                                                           [default: 20]
+  --page            Page number of paginated results                                                    [default: 1]
+  --status          Status of the zone                                                                      [string]
+  --zoneName        Array of domain names                                                                    [array]
 ```
 
 **Samples**:
 - `cf zones list --zoneName=example.com example2.com example3.com`
+- `cf zones list --perPage=1000 --fields=name,status,name_servers --exportCsv=/path/to/file.csv`
 - `cf zones list --perPage=10 --page=2`
 - `cf zones list --zoneName=example.com example2.com example3.com --fields=id`
 - `cf zones list --zoneName=example.com example2.com example3.com --fields=id | xargs -n1 -I % cf zones get %`
@@ -92,7 +98,7 @@ Options:
 
 ## Create new Zone
 
-reate new zone, permission needed: #zone:edit. See api doc here: https://api.cloudflare.com/#zone-create-zone
+Create new zone, permission needed: #zone:edit. See api doc here: https://api.cloudflare.com/#zone-create-zone
 
 **Command**: `cf zones create <zone> --accountId=<accountId>`
 
